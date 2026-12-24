@@ -1,3 +1,15 @@
+# Solution Assi 3
+
+A Student and Course model built to compare class, struct and record side by side, with the notes on each.
+
+- Stack: C# on .NET 11, console (`net11.0`)
+- Run: `dotnet run --project "Solution Assi 3/Solution Assi 3.csproj"`
+- Test: `dotnet test tests/SolutionAssi3.Tests/SolutionAssi3.Tests.csproj` - the tests start the built program, type into it and assert on what it printed
+
+The notes below are the original Arabic write-up for the assignment.
+
+---
+
 Research 
 1. Class vs Struct vs Record
 
